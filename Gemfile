@@ -6,7 +6,7 @@ gem "jekyll", "~> 4.4.1" # installed by `gem jekyll`
 gem "just-the-docs", "0.12.0" # pinned to the current release
 # gem "just-the-docs"        # always download the latest release
 
-gem "erb", "~> 6.0"
+gem "erb", "~> 6.1"
 gem "logger", "~> 1.7"
 
 # Windows tidak menyertakan database zoneinfo, sehingga tzinfo-data perlu di-bundle.
